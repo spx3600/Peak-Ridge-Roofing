@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Roof Snow Removal | Peak Ridge Roofing</title>
-<meta name="description" content="Professional roof snow and ice removal in Montreal — protect your roof structure during heavy winter storms.">
+<title data-i18n="deneigement.meta.title">Roof Snow Removal | Peak Ridge Roofing</title>
+<meta name="description" data-i18n-attr-content="deneigement.meta.description" content="Professional roof snow and ice removal in Montreal — protect your roof structure during heavy winter storms.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -21,23 +21,23 @@
 
     <nav aria-label="Primary">
       <ul class="navbar__links">
-        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html" data-i18n="common.nav.home">Home</a></li>
         <li class="has-dropdown active">
-          <a href="../index.html#services" aria-haspopup="true">Services</a>
+          <a href="../index.html#services" aria-haspopup="true" data-i18n="common.nav.services">Services</a>
           <ul class="dropdown">
-            <li><a href="installation.html"><span class="dot"></span>New Roof Installation</a></li>
-            <li><a href="refection.html"><span class="dot"></span>Re-Roofing & Renovation</a></li>
-            <li><a href="reparation.html"><span class="dot"></span>Roof Repairs</a></li>
-            <li><a href="entretien.html"><span class="dot"></span>Roof Inspection & Maintenance</a></li>
-            <li><a href="deneigement.html" aria-current="page"><span class="dot"></span>Roof Snow Removal</a></li>
-            <li><a href="ferblanterie.html"><span class="dot"></span>Sheet Metal Work</a></li>
-            <li><a href="puits-de-lumiere.html"><span class="dot"></span>Skylight Installation</a></li>
-            <li><a href="isolation-ventilation.html"><span class="dot"></span>Insulation & Ventilation</a></li>
-            <li><a href="urgence.html"><span class="dot"></span>24/7 Emergency Service</a></li>
+            <li><a href="installation.html"><span class="dot"></span><span data-i18n="common.services.installation">New Roof Installation</span></a></li>
+            <li><a href="refection.html"><span class="dot"></span><span data-i18n="common.services.refection">Re-Roofing & Renovation</span></a></li>
+            <li><a href="reparation.html"><span class="dot"></span><span data-i18n="common.services.reparation">Roof Repairs</span></a></li>
+            <li><a href="entretien.html"><span class="dot"></span><span data-i18n="common.services.entretien">Roof Inspection & Maintenance</span></a></li>
+            <li><a href="deneigement.html" aria-current="page"><span class="dot"></span><span data-i18n="common.services.deneigement">Roof Snow Removal</span></a></li>
+            <li><a href="ferblanterie.html"><span class="dot"></span><span data-i18n="common.services.ferblanterie">Sheet Metal Work</span></a></li>
+            <li><a href="puits-de-lumiere.html"><span class="dot"></span><span data-i18n="common.services.puitsDeLumiere">Skylight Installation</span></a></li>
+            <li><a href="isolation-ventilation.html"><span class="dot"></span><span data-i18n="common.services.isolationVentilation">Insulation & Ventilation</span></a></li>
+            <li><a href="urgence.html"><span class="dot"></span><span data-i18n="common.services.urgence">24/7 Emergency Service</span></a></li>
           </ul>
         </li>
-        <li><a href="../index.html#gallery">Our Work</a></li>
-        <li><a href="../index.html#contact">Contact Us</a></li>
+        <li><a href="../index.html#gallery" data-i18n="common.nav.ourWork">Our Work</a></li>
+        <li><a href="../index.html#contact" data-i18n="common.nav.contact">Contact Us</a></li>
       </ul>
     </nav>
 
@@ -46,7 +46,11 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
         (514) 555-0142
       </a>
-      <a href="../index.html#contact" class="btn btn--primary btn--sm">Get a Free Quote</a>
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button type="button" class="lang-switch__btn is-active" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-switch__btn" data-lang="fr" aria-pressed="false">FR</button>
+      </div>
+      <a href="../index.html#contact" class="btn btn--primary btn--sm" data-i18n="common.nav.getQuote">Get a Free Quote</a>
       <button class="navbar__toggle" aria-label="Toggle menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -57,11 +61,11 @@
 <section class="page-hero">
   <div class="container page-hero__inner">
     <div class="page-hero__breadcrumb">
-      <a href="../index.html">Home</a> / <a href="../index.html#services">Services</a> / Déneigement
+      <a href="../index.html" data-i18n="common.breadcrumb.home">Home</a> / <a href="../index.html#services" data-i18n="common.breadcrumb.services">Services</a> / <span data-i18n="deneigement.breadcrumb">Déneigement</span>
     </div>
-    <span class="eyebrow">Déneigement</span>
-    <h1>Roof Snow Removal</h1>
-    <p>Safe, professional snow and ice removal to protect your roof structure during heavy Quebec winters.</p>
+    <span class="eyebrow" data-i18n="deneigement.hero.eyebrow">Déneigement</span>
+    <h1 data-i18n="deneigement.hero.title">Roof Snow Removal</h1>
+    <p data-i18n="deneigement.hero.desc">Safe, professional snow and ice removal to protect your roof structure during heavy Quebec winters.</p>
   </div>
   <svg class="roofline roofline--alt" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
     <path d="M0,60 L0,40 L120,12 L260,40 L420,8 L600,38 L760,16 L940,42 L1100,14 L1280,40 L1440,18 L1440,60 Z"></path>
@@ -72,55 +76,55 @@
   <div class="container">
     <div class="content-layout">
       <div class="prose">
-        <h2>Managing the Weight of Winter</h2>
-        <p>Montreal winters can pile on feet of snow in a matter of days, and that snow is heavier than it looks — especially once it compacts or absorbs rain. Flat and low-slope roofs, in particular, aren't always designed to carry that extra load indefinitely. Our roof snow removal service safely reduces that load before it becomes a structural concern.</p>
+        <h2 data-i18n="deneigement.section1.title">Managing the Weight of Winter</h2>
+        <p data-i18n="deneigement.section1.body">Montreal winters can pile on feet of snow in a matter of days, and that snow is heavier than it looks — especially once it compacts or absorbs rain. Flat and low-slope roofs, in particular, aren't always designed to carry that extra load indefinitely. Our roof snow removal service safely reduces that load before it becomes a structural concern.</p>
 
-        <h2>What the Work Involves</h2>
-        <p>Our crews clear accumulated snow using plastic shovels, roof rakes, and other tools specifically chosen not to damage shingles or membrane underneath — metal tools and aggressive scraping are never used. On sloped roofs, we focus on the lower sections and eaves where ice dams form, removing snow and breaking up ice buildup to relieve pressure on gutters and flashing. We also clear eavestroughs and downspouts so meltwater has somewhere to go, and inspect for any areas where ice damming is already causing water to back up under the roofing.</p>
+        <h2 data-i18n="deneigement.section2.title">What the Work Involves</h2>
+        <p data-i18n="deneigement.section2.body">Our crews clear accumulated snow using plastic shovels, roof rakes, and other tools specifically chosen not to damage shingles or membrane underneath — metal tools and aggressive scraping are never used. On sloped roofs, we focus on the lower sections and eaves where ice dams form, removing snow and breaking up ice buildup to relieve pressure on gutters and flashing. We also clear eavestroughs and downspouts so meltwater has somewhere to go, and inspect for any areas where ice damming is already causing water to back up under the roofing.</p>
 
-        <h2>Why It Matters for Your Home</h2>
-        <p>Excessive snow load can stress roof framing on flat commercial and residential roofs, while ice dams along the eaves of sloped roofs force meltwater backward under your shingles — directly into your attic and ceilings. Both problems are largely preventable with timely snow and ice removal. We offer on-call service during major winter storms so you're not left waiting when conditions get serious.</p>
+        <h2 data-i18n="deneigement.section3.title">Why It Matters for Your Home</h2>
+        <p data-i18n="deneigement.section3.body">Excessive snow load can stress roof framing on flat commercial and residential roofs, while ice dams along the eaves of sloped roofs force meltwater backward under your shingles — directly into your attic and ceilings. Both problems are largely preventable with timely snow and ice removal. We offer on-call service during major winter storms so you're not left waiting when conditions get serious.</p>
 
         <div class="process-steps">
           <div class="process-step">
             <span class="process-step__num">01</span>
-            <h4>Site Assessment</h4>
-            <p>We evaluate snow load, roof type, and any visible signs of ice damming before starting.</p>
+            <h4 data-i18n="deneigement.process.0.title">Site Assessment</h4>
+            <p data-i18n="deneigement.process.0.body">We evaluate snow load, roof type, and any visible signs of ice damming before starting.</p>
           </div>
           <div class="process-step">
             <span class="process-step__num">02</span>
-            <h4>Safe Snow &amp; Ice Removal</h4>
-            <p>Snow and ice are cleared using non-damaging tools, with attention to eaves and drainage points.</p>
+            <h4 data-i18n="deneigement.process.1.title">Safe Snow &amp; Ice Removal</h4>
+            <p data-i18n="deneigement.process.1.body">Snow and ice are cleared using non-damaging tools, with attention to eaves and drainage points.</p>
           </div>
           <div class="process-step">
             <span class="process-step__num">03</span>
-            <h4>Eavestrough Check &amp; Prevention Tips</h4>
-            <p>We clear gutters and downspouts and flag any areas at risk for future ice damming.</p>
+            <h4 data-i18n="deneigement.process.2.title">Eavestrough Check &amp; Prevention Tips</h4>
+            <p data-i18n="deneigement.process.2.body">We clear gutters and downspouts and flag any areas at risk for future ice damming.</p>
           </div>
         </div>
       </div>
 
       <aside class="benefits-card">
-        <span class="eyebrow">Included</span>
-        <h3>What's Included</h3>
+        <span class="eyebrow" data-i18n="deneigement.benefits.eyebrow">Included</span>
+        <h3 data-i18n="deneigement.benefits.title">What's Included</h3>
         <ul class="benefits-list">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Non-damaging tools — no metal shovels or scrapers</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Flat &amp; low-slope roof snow load relief</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Ice dam removal at eaves and valleys</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Eavestrough &amp; downspout clearing</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>On-call service during winter storms</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Insured crews trained to work safely at height</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="deneigement.benefits.items.0">Non-damaging tools — no metal shovels or scrapers</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="deneigement.benefits.items.1">Flat & low-slope roof snow load relief</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="deneigement.benefits.items.2">Ice dam removal at eaves and valleys</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="deneigement.benefits.items.3">Eavestrough & downspout clearing</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="deneigement.benefits.items.4">On-call service during winter storms</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="deneigement.benefits.items.5">Insured crews trained to work safely at height</span></li>
         </ul>
-        <a href="../index.html#contact" class="btn btn--primary">Request a Free Quote</a>
+        <a href="../index.html#contact" class="btn btn--primary" data-i18n="common.buttons.requestQuote">Request a Free Quote</a>
       </aside>
     </div>
 
     <div class="inline-cta">
       <div>
-        <h3>Heavy snow on your roof?</h3>
-        <p>Get a free, no-obligation estimate from our licensed team.</p>
+        <h3 data-i18n="deneigement.cta.title">Heavy snow on your roof?</h3>
+        <p data-i18n="deneigement.cta.desc">Get a free, no-obligation estimate from our licensed team.</p>
       </div>
-      <a href="../index.html#contact" class="btn btn--dark">Request a Free Quote</a>
+      <a href="../index.html#contact" class="btn btn--dark" data-i18n="common.buttons.requestQuote">Request a Free Quote</a>
     </div>
   </div>
 </section>
@@ -133,31 +137,31 @@
           <img src="../assets/images/logo.png" alt="Peak Ridge Roofing logo">
           <span class="footer__brand-text">Peak Ridge<span>Roofing Co.</span></span>
         </a>
-        <p>Peak Ridge Roofing is a family-owned roofing contractor serving Montreal and the surrounding region. Licensed, insured, and accredited — we've been protecting homes and businesses with quality craftsmanship for over 20 years.</p>
+        <p data-i18n="common.footer.description">Peak Ridge Roofing is a family-owned roofing contractor serving Montreal and the surrounding region. Licensed, insured, and accredited — we've been protecting homes and businesses with quality craftsmanship for over 20 years.</p>
         <div class="footer__hours">
-          <strong>Business Hours</strong>
-          <div><span>Monday – Saturday</span><span>7:00 AM – 7:00 PM</span></div>
-          <div><span>Sunday</span><span>8:00 AM – 4:00 PM</span></div>
+          <strong data-i18n="common.footer.hoursTitle">Business Hours</strong>
+          <div><span data-i18n="common.footer.weekday">Monday – Saturday</span><span data-i18n="common.footer.weekdayHours">7:00 AM – 7:00 PM</span></div>
+          <div><span data-i18n="common.footer.sunday">Sunday</span><span data-i18n="common.footer.sundayHours">8:00 AM – 4:00 PM</span></div>
         </div>
       </div>
 
       <div>
-        <h4>Services</h4>
+        <h4 data-i18n="common.footer.servicesTitle">Services</h4>
         <ul class="footer__links">
-          <li><a href="installation.html">New Roof Installation</a></li>
-          <li><a href="refection.html">Re-Roofing & Renovation</a></li>
-          <li><a href="reparation.html">Roof Repairs</a></li>
-          <li><a href="entretien.html">Roof Inspection & Maintenance</a></li>
-          <li><a href="deneigement.html">Roof Snow Removal</a></li>
-          <li><a href="ferblanterie.html">Sheet Metal Work</a></li>
-          <li><a href="puits-de-lumiere.html">Skylight Installation</a></li>
-          <li><a href="isolation-ventilation.html">Insulation & Ventilation</a></li>
-          <li><a href="urgence.html">24/7 Emergency Service</a></li>
+          <li><a href="installation.html" data-i18n="common.services.installation">New Roof Installation</a></li>
+          <li><a href="refection.html" data-i18n="common.services.refection">Re-Roofing & Renovation</a></li>
+          <li><a href="reparation.html" data-i18n="common.services.reparation">Roof Repairs</a></li>
+          <li><a href="entretien.html" data-i18n="common.services.entretien">Roof Inspection & Maintenance</a></li>
+          <li><a href="deneigement.html" data-i18n="common.services.deneigement">Roof Snow Removal</a></li>
+          <li><a href="ferblanterie.html" data-i18n="common.services.ferblanterie">Sheet Metal Work</a></li>
+          <li><a href="puits-de-lumiere.html" data-i18n="common.services.puitsDeLumiere">Skylight Installation</a></li>
+          <li><a href="isolation-ventilation.html" data-i18n="common.services.isolationVentilation">Insulation & Ventilation</a></li>
+          <li><a href="urgence.html" data-i18n="common.services.urgence">24/7 Emergency Service</a></li>
         </ul>
       </div>
 
       <div>
-        <h4>Contact</h4>
+        <h4 data-i18n="common.footer.contactTitle">Contact</h4>
         <ul class="footer__contact">
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
@@ -176,9 +180,9 @@
     </div>
 
     <div class="footer__bottom">
-      <span>© 2026 Peak Ridge Roofing. All rights reserved.</span>
+      <span data-i18n="common.footer.rights">© 2026 Peak Ridge Roofing. All rights reserved.</span>
       <div class="footer__social">
-        <a href="#" aria-label="Peak Ridge Roofing on Facebook">
+        <a href="#" data-i18n-attr-aria-label="common.footer.facebookLabel" aria-label="Peak Ridge Roofing on Facebook">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
         </a>
       </div>
@@ -186,6 +190,9 @@
   </div>
 </footer>
 
+<script src="../js/translations.common.js"></script>
+<script src="../js/translations.deneigement.js"></script>
+<script src="../js/i18n.js"></script>
 <script src="../js/script.js"></script>
 </body>
 </html>

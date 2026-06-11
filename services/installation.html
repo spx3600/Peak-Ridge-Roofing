@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>New Roof Installation | Peak Ridge Roofing</title>
-<meta name="description" content="New roof installation in Montreal — asphalt shingles, TPO membranes, and full new-roof builds from a licensed, accredited roofing contractor.">
+<title data-i18n="installation.meta.title">New Roof Installation | Peak Ridge Roofing</title>
+<meta name="description" data-i18n-attr-content="installation.meta.description" content="New roof installation in Montreal — asphalt shingles, TPO membranes, and full new-roof builds from a licensed, accredited roofing contractor.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -24,23 +24,23 @@
 
     <nav aria-label="Primary">
       <ul class="navbar__links">
-        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html" data-i18n="common.nav.home">Home</a></li>
         <li class="has-dropdown active">
-          <a href="../index.html#services" aria-haspopup="true">Services</a>
+          <a href="../index.html#services" aria-haspopup="true" data-i18n="common.nav.services">Services</a>
           <ul class="dropdown">
-            <li><a href="installation.html" aria-current="page"><span class="dot"></span>New Roof Installation</a></li>
-            <li><a href="refection.html"><span class="dot"></span>Re-Roofing & Renovation</a></li>
-            <li><a href="reparation.html"><span class="dot"></span>Roof Repairs</a></li>
-            <li><a href="entretien.html"><span class="dot"></span>Roof Inspection & Maintenance</a></li>
-            <li><a href="deneigement.html"><span class="dot"></span>Roof Snow Removal</a></li>
-            <li><a href="ferblanterie.html"><span class="dot"></span>Sheet Metal Work</a></li>
-            <li><a href="puits-de-lumiere.html"><span class="dot"></span>Skylight Installation</a></li>
-            <li><a href="isolation-ventilation.html"><span class="dot"></span>Insulation & Ventilation</a></li>
-            <li><a href="urgence.html"><span class="dot"></span>24/7 Emergency Service</a></li>
+            <li><a href="installation.html" aria-current="page"><span class="dot"></span><span data-i18n="common.services.installation">New Roof Installation</span></a></li>
+            <li><a href="refection.html"><span class="dot"></span><span data-i18n="common.services.refection">Re-Roofing & Renovation</span></a></li>
+            <li><a href="reparation.html"><span class="dot"></span><span data-i18n="common.services.reparation">Roof Repairs</span></a></li>
+            <li><a href="entretien.html"><span class="dot"></span><span data-i18n="common.services.entretien">Roof Inspection & Maintenance</span></a></li>
+            <li><a href="deneigement.html"><span class="dot"></span><span data-i18n="common.services.deneigement">Roof Snow Removal</span></a></li>
+            <li><a href="ferblanterie.html"><span class="dot"></span><span data-i18n="common.services.ferblanterie">Sheet Metal Work</span></a></li>
+            <li><a href="puits-de-lumiere.html"><span class="dot"></span><span data-i18n="common.services.puitsDeLumiere">Skylight Installation</span></a></li>
+            <li><a href="isolation-ventilation.html"><span class="dot"></span><span data-i18n="common.services.isolationVentilation">Insulation & Ventilation</span></a></li>
+            <li><a href="urgence.html"><span class="dot"></span><span data-i18n="common.services.urgence">24/7 Emergency Service</span></a></li>
           </ul>
         </li>
-        <li><a href="../index.html#gallery">Our Work</a></li>
-        <li><a href="../index.html#contact">Contact Us</a></li>
+        <li><a href="../index.html#gallery" data-i18n="common.nav.ourWork">Our Work</a></li>
+        <li><a href="../index.html#contact" data-i18n="common.nav.contact">Contact Us</a></li>
       </ul>
     </nav>
 
@@ -49,7 +49,11 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
         (514) 555-0142
       </a>
-      <a href="../index.html#contact" class="btn btn--primary btn--sm">Get a Free Quote</a>
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button type="button" class="lang-switch__btn is-active" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-switch__btn" data-lang="fr" aria-pressed="false">FR</button>
+      </div>
+      <a href="../index.html#contact" class="btn btn--primary btn--sm" data-i18n="common.nav.getQuote">Get a Free Quote</a>
       <button class="navbar__toggle" aria-label="Toggle menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -63,11 +67,11 @@
 <section class="page-hero">
   <div class="container page-hero__inner">
     <div class="page-hero__breadcrumb">
-      <a href="../index.html">Home</a> / <a href="../index.html#services">Services</a> / Installation
+      <a href="../index.html" data-i18n="common.breadcrumb.home">Home</a> / <a href="../index.html#services" data-i18n="common.breadcrumb.services">Services</a> / <span data-i18n="installation.breadcrumb">Installation</span>
     </div>
-    <span class="eyebrow">Installation</span>
-    <h1>New Roof Installation</h1>
-    <p>Asphalt shingles, TPO membranes, and full new-roof builds — installed right, the first time.</p>
+    <span class="eyebrow" data-i18n="installation.hero.eyebrow">Installation</span>
+    <h1 data-i18n="installation.hero.title">New Roof Installation</h1>
+    <p data-i18n="installation.hero.desc">Asphalt shingles, TPO membranes, and full new-roof builds — installed right, the first time.</p>
   </div>
   <svg class="roofline roofline--alt" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
     <path d="M0,60 L0,40 L120,12 L260,40 L420,8 L600,38 L760,16 L940,42 L1100,14 L1280,40 L1440,18 L1440,60 Z"></path>
@@ -81,55 +85,55 @@
   <div class="container">
     <div class="content-layout">
       <div class="prose">
-        <h2>Built From the Deck Up</h2>
-        <p>New roof installation covers everything from a complete tear-off and replacement on an existing home to building a roof system from scratch on additions, garages, and new construction. At Peak Ridge Roofing, we install both pitched roofs — using premium architectural and 3-tab asphalt shingles — and flat or low-slope roofs, using fully-welded TPO single-ply membrane systems. Whatever the roof shape, the goal is the same: a watertight, code-compliant system that performs for decades.</p>
+        <h2 data-i18n="installation.section1.title">Built From the Deck Up</h2>
+        <p data-i18n="installation.section1.body">New roof installation covers everything from a complete tear-off and replacement on an existing home to building a roof system from scratch on additions, garages, and new construction. At Peak Ridge Roofing, we install both pitched roofs — using premium architectural and 3-tab asphalt shingles — and flat or low-slope roofs, using fully-welded TPO single-ply membrane systems. Whatever the roof shape, the goal is the same: a watertight, code-compliant system that performs for decades.</p>
 
-        <h2>What the Work Involves</h2>
-        <p>Every installation begins with an on-site assessment of your existing roof deck, structure, and ventilation. Damaged or rotted sheathing is replaced before any new material goes down. We install ice-and-water shield membrane along eaves, valleys, and around penetrations — the areas most exposed to Quebec's freeze-thaw cycles — followed by synthetic underlayment across the rest of the deck. From there, our crews install architectural shingles from manufacturers like IKO, GAF, and CertainTeed, or fully heat-welded TPO membrane from Carlisle for flat roofs, finishing with new flashing, drip edge, and ridge or roof-edge ventilation to keep the attic properly balanced.</p>
+        <h2 data-i18n="installation.section2.title">What the Work Involves</h2>
+        <p data-i18n="installation.section2.body">Every installation begins with an on-site assessment of your existing roof deck, structure, and ventilation. Damaged or rotted sheathing is replaced before any new material goes down. We install ice-and-water shield membrane along eaves, valleys, and around penetrations — the areas most exposed to Quebec's freeze-thaw cycles — followed by synthetic underlayment across the rest of the deck. From there, our crews install architectural shingles from manufacturers like IKO, GAF, and CertainTeed, or fully heat-welded TPO membrane from Carlisle for flat roofs, finishing with new flashing, drip edge, and ridge or roof-edge ventilation to keep the attic properly balanced.</p>
 
-        <h2>Why It Matters for Your Home</h2>
-        <p>Your roof is your home's first and most important line of defense. A correctly installed system — with the right underlayment, flashing details, and ventilation — is what stands between your family and Montreal's heavy snow loads, ice damming, and wind-driven rain. Cutting corners on these details is the most common reason roofs fail well before their expected lifespan. We build every roof the way we'd build our own.</p>
+        <h2 data-i18n="installation.section3.title">Why It Matters for Your Home</h2>
+        <p data-i18n="installation.section3.body">Your roof is your home's first and most important line of defense. A correctly installed system — with the right underlayment, flashing details, and ventilation — is what stands between your family and Montreal's heavy snow loads, ice damming, and wind-driven rain. Cutting corners on these details is the most common reason roofs fail well before their expected lifespan. We build every roof the way we'd build our own.</p>
 
         <div class="process-steps">
           <div class="process-step">
             <span class="process-step__num">01</span>
-            <h4>Assessment &amp; Quote</h4>
-            <p>We inspect your roof deck, structure, and ventilation, then provide a detailed written estimate with material options.</p>
+            <h4 data-i18n="installation.process.0.title">Assessment &amp; Quote</h4>
+            <p data-i18n="installation.process.0.body">We inspect your roof deck, structure, and ventilation, then provide a detailed written estimate with material options.</p>
           </div>
           <div class="process-step">
             <span class="process-step__num">02</span>
-            <h4>Tear-Off &amp; Deck Prep</h4>
-            <p>Old roofing is removed, the deck is inspected, and any damaged sheathing is replaced before new materials go down.</p>
+            <h4 data-i18n="installation.process.1.title">Tear-Off &amp; Deck Prep</h4>
+            <p data-i18n="installation.process.1.body">Old roofing is removed, the deck is inspected, and any damaged sheathing is replaced before new materials go down.</p>
           </div>
           <div class="process-step">
             <span class="process-step__num">03</span>
-            <h4>Installation &amp; Final Inspection</h4>
-            <p>New shingles or TPO membrane, flashing, and ventilation are installed, followed by a full quality walkthrough with you.</p>
+            <h4 data-i18n="installation.process.2.title">Installation &amp; Final Inspection</h4>
+            <p data-i18n="installation.process.2.body">New shingles or TPO membrane, flashing, and ventilation are installed, followed by a full quality walkthrough with you.</p>
           </div>
         </div>
       </div>
 
       <aside class="benefits-card">
-        <span class="eyebrow">Included</span>
-        <h3>What's Included</h3>
+        <span class="eyebrow" data-i18n="installation.benefits.eyebrow">Included</span>
+        <h3 data-i18n="installation.benefits.title">What's Included</h3>
         <ul class="benefits-list">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Free on-site assessment &amp; written quote</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Full tear-off &amp; deck inspection</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Ice &amp; water shield in vulnerable areas</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Asphalt shingle or TPO membrane systems</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Code-compliant ventilation</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>10-year workmanship warranty</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="installation.benefits.items.0">Free on-site assessment &amp; written quote</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="installation.benefits.items.1">Full tear-off &amp; deck inspection</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="installation.benefits.items.2">Ice &amp; water shield in vulnerable areas</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="installation.benefits.items.3">Asphalt shingle or TPO membrane systems</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="installation.benefits.items.4">Code-compliant ventilation</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="installation.benefits.items.5">10-year workmanship warranty</span></li>
         </ul>
-        <a href="../index.html#contact" class="btn btn--primary">Request a Free Quote</a>
+        <a href="../index.html#contact" class="btn btn--primary" data-i18n="common.buttons.requestQuote">Request a Free Quote</a>
       </aside>
     </div>
 
     <div class="inline-cta">
       <div>
-        <h3>Ready to plan your new roof?</h3>
-        <p>Get a free, no-obligation estimate from our licensed team.</p>
+        <h3 data-i18n="installation.cta.title">Ready to plan your new roof?</h3>
+        <p data-i18n="installation.cta.desc">Get a free, no-obligation estimate from our licensed team.</p>
       </div>
-      <a href="../index.html#contact" class="btn btn--dark">Request a Free Quote</a>
+      <a href="../index.html#contact" class="btn btn--dark" data-i18n="common.buttons.requestQuote">Request a Free Quote</a>
     </div>
   </div>
 </section>
@@ -145,31 +149,31 @@
           <img src="../assets/images/logo.png" alt="Peak Ridge Roofing logo">
           <span class="footer__brand-text">Peak Ridge<span>Roofing Co.</span></span>
         </a>
-        <p>Peak Ridge Roofing is a family-owned roofing contractor serving Montreal and the surrounding region. Licensed, insured, and accredited — we've been protecting homes and businesses with quality craftsmanship for over 20 years.</p>
+        <p data-i18n="common.footer.description">Peak Ridge Roofing is a family-owned roofing contractor serving Montreal and the surrounding region. Licensed, insured, and accredited — we've been protecting homes and businesses with quality craftsmanship for over 20 years.</p>
         <div class="footer__hours">
-          <strong>Business Hours</strong>
-          <div><span>Monday – Saturday</span><span>7:00 AM – 7:00 PM</span></div>
-          <div><span>Sunday</span><span>8:00 AM – 4:00 PM</span></div>
+          <strong data-i18n="common.footer.hoursTitle">Business Hours</strong>
+          <div><span data-i18n="common.footer.weekday">Monday – Saturday</span><span data-i18n="common.footer.weekdayHours">7:00 AM – 7:00 PM</span></div>
+          <div><span data-i18n="common.footer.sunday">Sunday</span><span data-i18n="common.footer.sundayHours">8:00 AM – 4:00 PM</span></div>
         </div>
       </div>
 
       <div>
-        <h4>Services</h4>
+        <h4 data-i18n="common.footer.servicesTitle">Services</h4>
         <ul class="footer__links">
-          <li><a href="installation.html">New Roof Installation</a></li>
-          <li><a href="refection.html">Re-Roofing & Renovation</a></li>
-          <li><a href="reparation.html">Roof Repairs</a></li>
-          <li><a href="entretien.html">Roof Inspection & Maintenance</a></li>
-          <li><a href="deneigement.html">Roof Snow Removal</a></li>
-          <li><a href="ferblanterie.html">Sheet Metal Work</a></li>
-          <li><a href="puits-de-lumiere.html">Skylight Installation</a></li>
-          <li><a href="isolation-ventilation.html">Insulation & Ventilation</a></li>
-          <li><a href="urgence.html">24/7 Emergency Service</a></li>
+          <li><a href="installation.html" data-i18n="common.services.installation">New Roof Installation</a></li>
+          <li><a href="refection.html" data-i18n="common.services.refection">Re-Roofing & Renovation</a></li>
+          <li><a href="reparation.html" data-i18n="common.services.reparation">Roof Repairs</a></li>
+          <li><a href="entretien.html" data-i18n="common.services.entretien">Roof Inspection & Maintenance</a></li>
+          <li><a href="deneigement.html" data-i18n="common.services.deneigement">Roof Snow Removal</a></li>
+          <li><a href="ferblanterie.html" data-i18n="common.services.ferblanterie">Sheet Metal Work</a></li>
+          <li><a href="puits-de-lumiere.html" data-i18n="common.services.puitsDeLumiere">Skylight Installation</a></li>
+          <li><a href="isolation-ventilation.html" data-i18n="common.services.isolationVentilation">Insulation & Ventilation</a></li>
+          <li><a href="urgence.html" data-i18n="common.services.urgence">24/7 Emergency Service</a></li>
         </ul>
       </div>
 
       <div>
-        <h4>Contact</h4>
+        <h4 data-i18n="common.footer.contactTitle">Contact</h4>
         <ul class="footer__contact">
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
@@ -188,9 +192,9 @@
     </div>
 
     <div class="footer__bottom">
-      <span>© 2026 Peak Ridge Roofing. All rights reserved.</span>
+      <span data-i18n="common.footer.rights">© 2026 Peak Ridge Roofing. All rights reserved.</span>
       <div class="footer__social">
-        <a href="#" aria-label="Peak Ridge Roofing on Facebook">
+        <a href="#" data-i18n-attr-aria-label="common.footer.facebookLabel" aria-label="Peak Ridge Roofing on Facebook">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
         </a>
       </div>
@@ -198,6 +202,9 @@
   </div>
 </footer>
 
+<script src="../js/translations.common.js"></script>
+<script src="../js/translations.installation.js"></script>
+<script src="../js/i18n.js"></script>
 <script src="../js/script.js"></script>
 </body>
 </html>
